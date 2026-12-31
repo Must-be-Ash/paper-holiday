@@ -1,0 +1,40 @@
+// The model-cut starter pieces, picked from several cuts each (see library/prompts.ts).
+// Rebuilt by tools/keep-cuts.py; edit library/cut/*.json, not this list.
+import type { Asset } from "../../src/paper/types.ts";
+import a0 from "./candles.json";
+import a1 from "./candy-cane.json";
+import a2 from "./cardinal.json";
+import a3 from "./cat.json";
+import a4 from "./champagne.json";
+import a5 from "./city-skyline.json";
+import a6 from "./clock.json";
+import a7 from "./confetti.json";
+import a8 from "./dog.json";
+import a9 from "./dreidel.json";
+import a10 from "./elf.json";
+import a11 from "./elf-hat.json";
+import a12 from "./fireworks.json";
+import a13 from "./forest.json";
+import a14 from "./fox.json";
+import a15 from "./gelt.json";
+import a16 from "./gift.json";
+import a17 from "./gingerbread.json";
+import a18 from "./menorah.json";
+import a19 from "./mittens.json";
+import a20 from "./numerals-2027.json";
+import a21 from "./ornament.json";
+import a22 from "./santa.json";
+import a23 from "./scarf.json";
+import a24 from "./skates.json";
+import a25 from "./sled.json";
+import a26 from "./sleigh.json";
+import a27 from "./snowflake.json";
+import a28 from "./snowman.json";
+import a29 from "./star-of-david.json";
+import a30 from "./stocking.json";
+import a31 from "./string-lights.json";
+import a32 from "./tree-star.json";
+import a33 from "./window-frame.json";
+import a34 from "./wreath.json";
+
+export const CUT: Asset[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34] as Asset[];

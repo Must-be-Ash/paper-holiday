@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 1,
+  "name": "paper-holiday",
+  "displayName": "Paper Holiday",
+  "version": "0.1.18",
+  "about": {
+    "summary": "Make holiday cards from paper cutouts with an agent: point at any piece, ask for a fix, and only that part changes.",
+    "description": "Paper Holiday cuts holiday cards, posts and wallpapers out of layered paper with you. Start from a ready-made card, describe a scene, or upload a photo and get paper-doll versions of your family and pets. Drag, resize, recolour and lock pieces by hand. To change something, click a piece (or click again for a part, like the reindeer's antlers), drop a pin with a note, and press Apply: the agent re-cuts only what you pointed at, and you accept or undo each fix. Switch between a shadow-box look and torn-paper collage at any time, and export a PNG, a print-ready card PDF or a short looping video."
+  },
+  "visuals": {
+    "icon": "icon.png",
+    "creatorColor": "#b3262f"
+  },
+  "files": [
+    "dist/**",
+    "icon.png"
+  ],
+  "runtime": {
+    "model": {
+      "default": {
+        "recommended": ["anthropic/claude-sonnet-5.5"],
+        "capabilities": ["tool_use", "vision"],
+        "description": "Cuts new paper pieces, applies pinned fixes, reads family photos, checks its own work."
+      },
+      "fast": {
+        "recommended": ["anthropic/claude-haiku-5.5"],
+        "description": "Quick replies, routing, names for new pieces and card messages."
+      }
+    },
+    "mcp": {}
+  },
+  "network": "none",
+  "entrypoint": "bun dist/agent.js",
+  "protocol": "agentrpc.v1",
+  "env": {
+    "requires": ["bun"]
+  }
+}

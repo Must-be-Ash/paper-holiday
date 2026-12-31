@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.axe
+local/
+.DS_Store
+scene/dist/
+evals/results/
+
+# Developer credentials, temporary exports and diagnostics
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.log
+coverage/
+*.tsbuildinfo
